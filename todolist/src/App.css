@@ -1,0 +1,40 @@
+.home{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.create_form input{
+  width: 300px;
+  padding:10px;
+  border-bottom: 2px solid ;
+  outline: none;
+}
+.create_form button {
+  padding: 10px;
+  background-color: black;
+  color:white;
+  cursor: pointer;
+
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  width: 345px;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+  height: 35px; /* no space between number and unit */
+  padding: 2px 5px;
+  margin-top: 2px;
+  border-radius: 5px; /* optional: makes it look nicer */
+}
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.icon {
+  cursor: pointer;
+}
